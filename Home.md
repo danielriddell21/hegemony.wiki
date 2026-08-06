@@ -1,6 +1,6 @@
 # hegemony
 
-> *n.* dominance of one power over the rest — here, argued out on a grid.
+> *hegemony* — rule by one, settled on a grid.
 
 A territory-war simulation where competing algorithms fight to control a shared grid.
 
