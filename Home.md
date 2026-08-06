@@ -1,5 +1,7 @@
 # hegemony
 
+> *n.* dominance of one power over the rest — here, argued out on a grid.
+
 A territory-war simulation where competing algorithms fight to control a shared grid.
 
 hegemony pits pluggable strategies against each other on a shared grid: factions expand, attack, and defend to claim territory. Run a batch tournament headlessly, or watch a single match in the GUI.
