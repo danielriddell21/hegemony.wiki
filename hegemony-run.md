@@ -43,7 +43,7 @@ brew install --cask danielriddell21/tap/hegemony
 
 Plus the shared [simulation parameters](Simulation-parameters).
 
-Recording flags are also registered on this command; run `hegemony run --help` for the set available in your build.
+Documentation clips are produced by `just demos` (`tools/demogen`) rather than by flags on this command.
 
 ---
 
