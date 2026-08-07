@@ -6,6 +6,8 @@ A territory-war simulation where competing algorithms fight to control a shared 
 
 hegemony pits pluggable strategies against each other on a shared grid: factions expand, attack, and defend to claim territory. Run a batch tournament headlessly, or watch a single match in the GUI.
 
+![a full free-for-all](https://raw.githubusercontent.com/danielriddell21/hegemony/trunk/docs/demos/match.gif)
+
 ## Commands
 
 | Command | Wiki page | Description |
@@ -14,7 +16,14 @@ hegemony pits pluggable strategies against each other on a shared grid: factions
 | `hegemony run` | [hegemony run](hegemony-run) | Watch a match in the GUI — war map and leaderboard in separate windows |
 | `hegemony evolve` | [hegemony evolve](hegemony-evolve) | Search weights for the Evolved strategy and print the best vector |
 
-All three share the same [simulation parameters](Simulation-parameters).
+All three share the same [simulation parameters](Simulation-parameters), and enter the
+same [strategies](Strategies).
+
+| Page | Description |
+|---|---|
+| [Strategies](Strategies) | The thirteen registered strategies |
+| [Simulation parameters](Simulation-parameters) | The flags shared by every command |
+| [Demos](Demos) | War-map clips, and how they are generated |
 
 ## Install
 

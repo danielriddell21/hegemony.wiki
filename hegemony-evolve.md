@@ -50,7 +50,7 @@ hegemony evolve
 hegemony evolve --population 12 --generations 5 --seeds 4
 
 # Longer search against a chosen panel
-hegemony evolve --opponents expand,defend,random --population 80 --generations 50
+hegemony evolve --opponents Greedy,Turtle,Random --population 80 --generations 50
 
 # Reproduce a search exactly
 hegemony evolve --seed 99

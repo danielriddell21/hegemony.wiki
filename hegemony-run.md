@@ -60,7 +60,7 @@ just gui run --width 48 --height 48 --cell-size 12
 just gui run --tps 4
 
 # Watch a specific matchup, reproducibly
-just gui run --strategies expand,defend --seed 7
+just gui run --strategies Blitzkrieg,Turtle,Bulwark --seed 7
 ```
 
 ---

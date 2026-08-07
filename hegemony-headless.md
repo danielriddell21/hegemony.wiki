@@ -40,7 +40,7 @@ hegemony headless
 hegemony headless --seeds 50 --width 24 --height 24
 
 # Head-to-head between two strategies
-hegemony headless --strategies expand,defend --seeds 200
+hegemony headless --strategies Blitzkrieg,Turtle --seeds 200
 
 # Reproduce a specific run
 hegemony headless --seed 12345 --seeds 20
